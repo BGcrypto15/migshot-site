@@ -22,6 +22,9 @@ export const SHOP = {
   googleListingUrl:
     "https://www.google.com/maps/search/?api=1&query=Migshot+Auto+Solutions+2701+E+Butler+St+Philadelphia+PA",
   formspreeEndpoint: "https://formspree.io/f/xeebywka",
+  // Miguel's Sunbit pre-qualification link. Paste it here and the Payment
+  // plans section shows an "apply" button. Leave empty to show "text us".
+  sunbitApplyUrl: "",
 };
 
 // day: 0 = Sunday. open/close are 24h hours. null = closed.

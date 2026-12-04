@@ -1,0 +1,157 @@
+.financing__panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--space-xl);
+  align-items: center;
+  padding: var(--space-xl);
+  background:
+    radial-gradient(ellipse 70% 90% at 100% 0%, rgba(30, 99, 201, 0.16), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 0% 100%, rgba(255, 90, 31, 0.1), transparent 60%),
+    var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.financing__panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-accent-3), var(--color-accent));
+}
+
+.financing__h2-accent {
+  color: var(--color-accent);
+  text-shadow: var(--glow-accent);
+}
+
+.financing__brand {
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.financing__points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: var(--space-md);
+}
+
+.financing__points li {
+  position: relative;
+  padding-left: 1.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* check mark in a ring */
+.financing__points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.12em;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 50%;
+  border: 2px solid var(--color-accent);
+  background: rgba(255, 90, 31, 0.08);
+}
+
+.financing__points li::after {
+  content: "";
+  position: absolute;
+  left: 0.45rem;
+  top: 0.38em;
+  width: 0.35rem;
+  height: 0.6rem;
+  border: solid var(--color-accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.financing__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.financing__steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.financing-step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  background: rgba(3, 3, 3, 0.55);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.financing-step__num {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-xl);
+  color: var(--color-accent);
+  border: 1px solid rgba(255, 90, 31, 0.45);
+  background: rgba(255, 90, 31, 0.08);
+}
+
+.financing-step h3 {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.25;
+  margin-bottom: 0.25rem;
+}
+
+.financing-step p {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.financing__fine {
+  margin-top: var(--space-sm);
+  font-size: var(--text-xs);
+  color: var(--color-text-dim);
+  max-width: 760px;
+}
+
+@media (max-width: 1024px) {
+  .financing__panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-lg);
+  }
+}
+
+@media (max-width: 600px) {
+  .financing__panel {
+    padding: var(--space-lg) var(--space-sm);
+  }
+
+  .financing-step {
+    padding: var(--space-sm);
+  }
+
+  .financing__actions .btn {
+    width: 100%;
+  }
+}

@@ -71,6 +71,9 @@ function Hero() {
             <a href="#fleet">Fleet accounts</a>
           </li>
           <li>Towing available</li>
+          <li>
+            <a href="#financing">Payment plans</a>
+          </li>
         </ul>
 
         <a

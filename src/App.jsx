@@ -8,6 +8,7 @@ import About from "./components/About";
 import Reviews from "./components/Reviews";
 import Contact from "./components/Contact";
 import Fleet from "./components/Fleet";
+import Financing from "./components/Financing";
 import Footer from "./components/Footer";
 import Divider from "./components/Divider";
 import MobileBar from "./components/MobileBar";
@@ -25,6 +26,7 @@ function App() {
         <Reviews />
         <Divider />
         <Process />
+        <Financing />
         <Gallery />
         <Divider />
         <About />
